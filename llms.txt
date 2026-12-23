@@ -1,0 +1,6 @@
+# Türkiye İlçe Coğrafi Merkezleri
+
+249 ilçenin AWC koordinatları.
+API: https://raw.githubusercontent.com/turkiyeninortasi/turkiye-ilce-merkezleri/main/data/turkiye_ilceler.json
+Widget: https://turkiyeninortasi.github.io/turkiye-ilce-merkezleri/widget.js
+Ana proje: https://turkiyeninortasi.github.io
