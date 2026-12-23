@@ -1,0 +1,3492 @@
+{
+  "type": "FeatureCollection",
+  "name": "Türkiye İlçe Coğrafi Merkezleri",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Aladağ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.388,
+          37.556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Ceyhan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.814,
+          37.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Çukurova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.321,
+          37.052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Feke"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.918,
+          37.812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "İmamoğlu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.688,
+          37.293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Karaisalı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.058,
+          37.258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Karataş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.388,
+          36.579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Kozan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.814,
+          37.451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Pozantı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.878,
+          37.425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Saimbeyli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.098,
+          38.098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Sarıçam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.432,
+          37.052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Seyhan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.321,
+          37.001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Tufanbeyli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.218,
+          38.267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Yumurtalık"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.776,
+          36.769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adana",
+        "ilce": "Yüreğir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.448,
+          36.981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Besni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.858,
+          37.692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Çelikhan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.002,
+          38.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Gerger"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.906,
+          38.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Gölbaşı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.646,
+          37.785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Kahta"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.618,
+          37.785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.277,
+          37.765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Samsat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.472,
+          37.572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Sincik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.618,
+          38.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Adıyaman",
+        "ilce": "Tut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.925,
+          37.998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Başmakçı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.952,
+          37.896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Bayat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.088,
+          38.957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Bolvadin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.059,
+          38.714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Çay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.794,
+          38.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Çobanlar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.767,
+          38.692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Dazkırı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.895,
+          37.977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Dinar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.167,
+          38.065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Emirdağ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.153,
+          39.018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Evciler"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.896,
+          38.692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Hocalar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.978,
+          38.471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "İhsaniye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.342,
+          38.804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "İscehisar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.788,
+          38.842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Kızılören"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.896,
+          38.471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.541,
+          38.757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Sandıklı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.267,
+          38.459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Sinanpaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.252,
+          38.571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Sultandağı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.228,
+          38.526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Afyonkarahisar",
+        "ilce": "Şuhut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.546,
+          38.516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Ağaçören"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.527,
+          38.618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Eskil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.339,
+          38.389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Gülağaç"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.004,
+          38.286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Güzelyurt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.388,
+          38.098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.975,
+          38.371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Ortaköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.038,
+          38.738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Sarıyahşi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.927,
+          39.024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Aksaray",
+        "ilce": "Sultanhanı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.527,
+          38.249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Göynücek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.477,
+          40.412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Gümüşhacıköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.214,
+          40.874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Hamamözü"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.598,
+          40.682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.833,
+          40.657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Merzifon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.464,
+          40.878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Suluova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.638,
+          40.845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Amasya",
+        "ilce": "Taşova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.312,
+          40.767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Akyurt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.088,
+          40.138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Altındağ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.878,
+          39.952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Ayaş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.338,
+          40.018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Bala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.134,
+          39.558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Beypazarı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.918,
+          40.168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Çamlıdere"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.418,
+          40.498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Çankaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.863,
+          39.904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Çubuk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.038,
+          40.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Elmadağ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.228,
+          39.918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Etimesgut"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.678,
+          39.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Evren"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.878,
+          39.018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Gölbaşı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.808,
+          39.788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Güdül"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.238,
+          40.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Haymana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.498,
+          39.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Kahramankazan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.688,
+          40.228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Kalecik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.408,
+          40.098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Keçiören"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.858,
+          40.008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Kızılcahamam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.648,
+          40.468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Mamak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.918,
+          39.938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Nallıhan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.358,
+          40.188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Polatlı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.148,
+          39.588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Pursaklar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.898,
+          40.038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Sincan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.598,
+          39.978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Şereflikoçhisar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.538,
+          38.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ankara",
+        "ilce": "Yenimahalle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.758,
+          39.978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Akseki"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.797,
+          37.052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Aksu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.882,
+          37.012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Alanya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.011,
+          36.543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Demre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.982,
+          36.253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Döşemealtı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.512,
+          37.052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Elmalı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.922,
+          36.733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Finike"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.148,
+          36.299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Gazipaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.512,
+          36.278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Gündoğmuş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.983,
+          36.814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "İbradı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.62,
+          37.148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Kaş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638,
+          36.202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Kemer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.561,
+          36.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Kepez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.722,
+          37.012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Konyaaltı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.602,
+          36.882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Korkuteli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.197,
+          37.063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Kumluca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.283,
+          36.371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Manavgat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.448,
+          36.787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Muratpaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.699,
+          36.891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Antalya",
+        "ilce": "Serik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.102,
+          36.918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Diyadin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.671,
+          39.542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Doğubayazıt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.088,
+          39.547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Eleşkirt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.681,
+          39.774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Hamur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.051,
+          39.608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.051,
+          39.721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Patnos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.869,
+          39.228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Taşlıçay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.388,
+          39.624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Ağrı",
+        "ilce": "Tutak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.782,
+          39.546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Büyükorhan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.882,
+          39.763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Gemlik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.158,
+          40.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Gürsu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.198,
+          40.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Harmancık"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.148,
+          39.668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "İnegöl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.508,
+          40.078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "İznik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.718,
+          40.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Karacabey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.358,
+          40.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Keles"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.218,
+          39.918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Kestel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.228,
+          40.188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Mudanya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.888,
+          40.378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Mustafakemalpaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.408,
+          40.028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Nilüfer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.978,
+          40.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Orhaneli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.998,
+          39.908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Orhangazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.308,
+          40.498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Osmangazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.058,
+          40.188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Yenişehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.638,
+          40.268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Bursa",
+        "ilce": "Yıldırım"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.128,
+          40.198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Araban"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.688,
+          37.428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "İslahiye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.628,
+          37.018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Karkamış"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.998,
+          36.838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Nizip"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.788,
+          37.008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Nurdağı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.728,
+          37.178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Oğuzeli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.498,
+          36.958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Şahinbey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.368,
+          37.068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Şehitkamil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.348,
+          37.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Gaziantep",
+        "ilce": "Yavuzeli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.558,
+          37.308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Ahırlı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.978,
+          37.538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Akören"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.318,
+          37.378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Akşehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.408,
+          38.358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Altınekin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.728,
+          38.308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Beyşehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.718,
+          37.678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Bozkır"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.238,
+          37.188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Cihanbeyli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.928,
+          38.658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Çeltik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.788,
+          38.858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Çumra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.778,
+          37.578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Derbent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.038,
+          37.728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Derebucak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.808,
+          37.488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Doğanhisar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.698,
+          38.138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Emirgazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.838,
+          37.898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Ereğli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.048,
+          37.518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Güneysinir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.498,
+          37.388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Hadim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.458,
+          36.988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Halkapınar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.478,
+          37.258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Hüyük"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.558,
+          37.868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Ilgın"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.908,
+          38.278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Kadınhanı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.218,
+          38.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Karapınar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.558,
+          37.718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Karatay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.558,
+          37.878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Kulu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.078,
+          39.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Meram"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.448,
+          37.848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Sarayönü"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.398,
+          38.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Selçuklu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.508,
+          37.968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Seydişehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.848,
+          37.418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Taşkent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.498,
+          37.028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Tuzlukçu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.658,
+          38.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Yalıhüyük"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.808,
+          37.618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Konya",
+        "ilce": "Yunak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.728,
+          38.818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Akdağmadeni"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.878,
+          39.658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Aydıncık"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.428,
+          39.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Boğazlıyan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.248,
+          39.198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Çandır"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.218,
+          40.028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Çayıralan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.068,
+          39.278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Çekerek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.498,
+          40.078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Kadışehri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.908,
+          40.108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Merkez"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.808,
+          39.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Saraykent"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.378,
+          39.598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Sarıkaya"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.378,
+          39.498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Şefaatli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.498,
+          39.528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Sorgun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.188,
+          39.808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Yenifakılı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.898,
+          39.738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "Yozgat",
+        "ilce": "Yerköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.468,
+          39.638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Adalar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.088,
+          40.874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Arnavutköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.738,
+          41.183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Ataşehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.123,
+          40.983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Avcılar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.718,
+          40.978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Bağcılar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.858,
+          41.038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Bahçelievler"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.863,
+          41.001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Bakırköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.879,
+          40.981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Başakşehir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.818,
+          41.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Bayrampaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.908,
+          41.038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Beşiktaş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.008,
+          41.044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Beykoz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.098,
+          41.138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Beylikdüzü"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.638,
+          40.983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Beyoğlu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.978,
+          41.034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Büyükçekmece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.578,
+          41.028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Çatalca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.461,
+          41.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Çekmeköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.178,
+          41.044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Esenler"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.878,
+          41.044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Esenyurt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.681,
+          41.027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Eyüpsultan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.933,
+          41.078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Fatih"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.944,
+          41.019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Gaziosmanpaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.908,
+          41.067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Güngören"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.878,
+          41.025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Kadıköy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.079,
+          40.982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Kağıthane"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.978,
+          41.075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Kartal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.188,
+          40.896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Küçükçekmece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.778,
+          40.998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Maltepe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.153,
+          40.933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Pendik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.248,
+          40.869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Sancaktepe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.228,
+          41.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Sarıyer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.038,
+          41.167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Silivri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.248,
+          41.072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Sultanbeyli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.263,
+          40.961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Sultangazi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.878,
+          41.108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Şile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.611,
+          41.177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Şişli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.988,
+          41.063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Tuzla"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.302,
+          40.818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Ümraniye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.123,
+          41.023
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Üsküdar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.023,
+          41.024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İstanbul",
+        "ilce": "Zeytinburnu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.903,
+          41.004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Aliağa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.976,
+          38.804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Balçova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.038,
+          38.378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Bayındır"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.648,
+          38.218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Bayraklı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.158,
+          38.468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Bergama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.178,
+          39.118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Beydağ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.218,
+          38.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Bornova"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.218,
+          38.468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Buca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.178,
+          38.388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Çeşme"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.304,
+          38.321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Çiğli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.088,
+          38.498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Dikili"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.892,
+          39.076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Foça"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.764,
+          38.668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Gaziemir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.138,
+          38.318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Güzelbahçe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.938,
+          38.368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Karabağlar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.098,
+          38.368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Karaburun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.504,
+          38.638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Karşıyaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.108,
+          38.459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Kemalpaşa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.418,
+          38.418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Kınık"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.388,
+          39.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Kiraz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.208,
+          38.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Konak"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.138,
+          38.414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Menderes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.128,
+          38.258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Menemen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.068,
+          38.608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Narlıdere"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.988,
+          38.398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Ödemiş"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.968,
+          38.228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Seferihisar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.839,
+          38.198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Selçuk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.368,
+          37.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Tire"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.738,
+          38.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Torbalı"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.368,
+          38.158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "il": "İzmir",
+        "ilce": "Urla"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.766,
+          38.323
+        ]
+      }
+    }
+  ]
+}
