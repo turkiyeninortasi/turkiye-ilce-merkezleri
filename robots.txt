@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://turkiyeninortasi.github.io/turkiye-ilce-merkezleri/sitemap.xml
